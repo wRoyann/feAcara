@@ -1,3 +1,4 @@
 export const environment = {
     API_URL: process.env.NEXT_PUBLIC_API_URL,
+    AUTH_SCREET: process.env.NEXT_AUTH_SCREET,
 };
