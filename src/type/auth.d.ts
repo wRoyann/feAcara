@@ -10,4 +10,8 @@ interface IActivation {
     code: string;
 }
 
-export type { IRegister, IActivation };
+interface IPropsType {
+    status: "success" | "failed";
+}
+
+export type { IRegister, IActivation, IPropsType };
